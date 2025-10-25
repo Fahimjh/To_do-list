@@ -1,0 +1,129 @@
+.home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* make the header bigger and centered like your first image */
+.home h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 34px;
+    margin: 16px 0;
+    text-align: center;
+}
+
+/* layout for the form */
+.create_form{
+    display:flex;
+    align-items:center;
+    width: 60%;
+    max-width: 600px;
+    margin-bottom: 12px;
+}
+
+.create_form input{
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #222;
+    outline: none;
+    font-size: 16px;
+}
+
+/* keep button same black square look */
+.create_form button{
+    padding: 10px 14px;
+    background-color: black;
+    color:white;
+    cursor: pointer;
+    border: none;
+}
+
+/* new styles for each todo row */
+.todo_item {
+    display: flex;
+    align-items: center;
+    width: 60%;
+    max-width: 600px;
+    background: #000;         /* black bar */
+    color: #fff;              /* white text/icons */
+    padding: 8px 12px;
+    margin-top: 10px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', serif;
+    gap: 12px;
+}
+
+/* center text area and allow it to take available space */
+.todo_text {
+    flex: 1;
+    text-align: left;
+    padding: 0 8px;
+    word-break: break-word;
+    cursor: pointer;
+}
+
+/* icon buttons */
+.mark_btn,
+.delete_btn {
+    border: none;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    line-height: 1;
+    transition: all 0.12s ease;
+}
+
+/* default: empty square for unchecked */
+.mark_btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #fff;    /* white outline circle */
+    background: transparent;   
+    color: transparent;        /* hide check when unchecked */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    padding: 0;
+}
+
+/* checked state: green with tick visible */
+.mark_btn.done {
+    background: #fff;          /* white filled circle */
+    color: #000;               /* black check */
+    border: none;
+}
+
+/* visually show completed item */
+.todo_text.done {
+    text-decoration: line-through;
+    opacity: 0.8;
+}
+
+/* delete button on right: white icon (transparent square background) */
+.delete_btn {
+    background: transparent;
+    color: #fff;
+    border: none;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* hover effects */
+.mark_btn:hover,
+.delete_btn:hover { transform: translateY(-1px); opacity: 0.9; }
